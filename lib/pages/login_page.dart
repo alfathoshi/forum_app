@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:forum_app/pages/forum_page.dart';
 import 'package:forum_app/pages/regsiter_page.dart';
 import '../services/auth_service.dart';
 
