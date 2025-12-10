@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:forum_app/services/notification_service.dart';
 import '../services/auth_service.dart';
 import '../services/forum_service.dart';
 import '../widgets/post_tile.dart'; // >>> INI TAMBAHIN BRO
@@ -22,6 +23,12 @@ class _ForumPageState extends State<ForumPage> {
           IconButton(
             icon: const Icon(Icons.logout),
             onPressed: AuthService.logout,
+          ),
+          IconButton(
+            icon: const Icon(Icons.code),
+            onPressed: () {
+              NotificationService.getFCMToken();
+            },
           ),
         ],
       ),
