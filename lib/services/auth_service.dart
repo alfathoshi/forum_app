@@ -6,6 +6,7 @@ class AuthService {
   static Future<void> login(String email, String password) async {
     try {
       await auth.signInWithEmailAndPassword(email: email, password: password);
+      print(auth.currentUser);
     } on FirebaseAuthException catch (e) {
       throw _handleFirebaseError(e);
     }

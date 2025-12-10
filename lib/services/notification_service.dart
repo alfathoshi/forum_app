@@ -23,9 +23,10 @@ class NotificationService {
     await showFlutterNotification(message);
   }
 
-  static Future<void> getFCMToken() async {
-    String? token = await _firebaseMessaging.getToken();
-    print("FCM TOKEN : ${token}");
+  static Future<String?> getFCMToken() async {
+    final token = await _firebaseMessaging.getToken();
+    print(token);
+    return token;
   }
 
   static Future<void> showFlutterNotification(RemoteMessage message) async {
